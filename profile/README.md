@@ -1,24 +1,25 @@
 # Siltpoke
 
-**A reliability layer for AI-assisted software development.**
+**A project-centered system for AI-assisted software engineering.**
 
-AI coding agents can generate code, but building and maintaining real software requires more than code generation. It requires persistent project context, observable agent behavior, independent evaluation, and verifiable results.
+Software engineering is more than code generation. It requires persistent context, intentional decisions, independent evaluation, and an understanding of what gets built.
 
-Siltpoke builds the infrastructure that makes AI-assisted software development more reliable, transparent, and continuous.
+Siltpoke keeps these capabilities independent of any single coding agent, enabling developers to build, understand, and maintain software with AI over time.
 
 ## Projects
 
-- **[Siltpoke Review](https://github.com/Siltpoke/siltpoke)** — Independent evaluation and evidence-backed review of AI-generated code changes, combining deterministic checks with LLM-based reasoning while keeping developers in control.
-- **[Project Life Cycle](https://github.com/Siltpoke/project-life-cycle)** — Persistent project context infrastructure that preserves developer intent, decisions, progress, and code evolution across sessions and agents.
-- **[Session Tracer](https://github.com/Siltpoke/session-tracer)** — Agent observability infrastructure that transforms coding session transcripts into structured, privacy-scrubbed execution traces.
+- **[Siltpoke](https://github.com/Siltpoke/siltpoke)** — A persistent coding companion that independently reviews agent-generated changes, verifies evidence, understands codebases, and accumulates project knowledge.
+- **[Project Life Cycle](https://github.com/Siltpoke/project-life-cycle)** — A structured engineering workflow that connects developer intent, specifications, decisions, implementation, verification, and release.
+- **[Session Tracer](https://github.com/Siltpoke/session-tracer)** — Agent observability infrastructure that transforms coding sessions into structured, privacy-scrubbed execution traces.
 
 ## Our Approach
 
-Together, these projects address three fundamental questions:
-
+- **Align** — What are we building, and why?
 - **Observe** — What did the agent actually do?
+- **Verify** — Is the work correct, and what evidence supports it?
+- **Understand** — How does the resulting system work?
 - **Remember** — What has changed, and why?
-- **Verify** — Does the agent's work align with developer intent and available evidence?
+- **Learn** — What can we carry forward?
 
 ## Core Principles
 
@@ -30,8 +31,6 @@ Together, these projects address three fundamental questions:
 
 ## Our Mission
 
-To make AI-assisted software development a reliable, observable, and sustainable engineering practice — not just a faster way to generate code.
+To make AI-assisted software engineering a reliable, understandable, and sustainable practice — where human understanding grows alongside the software being built.
 
-Ultimately, we ask:
-
-> **How can humans reliably build, understand, and maintain real software with AI agents over time?**
+[Website](https://siltpoke.com) · [Documentation](https://siltpoke.com/docs.html)
