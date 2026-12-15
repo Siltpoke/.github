@@ -1,20 +1,23 @@
 # Siltpoke
 
-**A project-centered system for AI-assisted software engineering.**
+**Developer tools for traceable, verifiable AI-assisted software engineering.**
 
-Software engineering is more than code generation. It requires persistent context, intentional decisions, independent evaluation, and an understanding of what gets built.
+AI coding agents are changing how software is built. But generating code is only part of software engineering. Developers still need to preserve project context, understand how changes are made, and verify that the results are correct.
 
-Siltpoke keeps these capabilities independent of any single coding agent, enabling developers to build, understand, and maintain software with AI over time.
+Siltpoke builds complementary tools that help developers maintain context, visibility, and control throughout AI-assisted software development.
 
 ## Projects
 
-- **[Siltpoke](https://github.com/Siltpoke/siltpoke)** — A persistent coding companion that independently reviews agent-generated changes, verifies evidence, understands codebases, and accumulates project knowledge.
-- **[Project Life Cycle](https://github.com/Siltpoke/project-life-cycle)** — A structured engineering workflow that connects developer intent, specifications, decisions, implementation, verification, and release.
-- **[Session Tracer](https://github.com/Siltpoke/session-tracer)** — Agent observability infrastructure that transforms coding sessions into structured, privacy-scrubbed execution traces.
+- **[Siltpoke](https://github.com/Siltpoke/siltpoke)** — A coding companion for CLI agents that independently reviews agent-generated changes with evidence-backed findings, maps codebases, and preserves project knowledge across sessions.
+- **[Project Life Cycle](https://github.com/Siltpoke/project-life-cycle)** — A structured engineering workflow that connects developer intent, specifications, planning, implementation, verification, shipping, and release.
+- **[Session Tracer](https://github.com/Siltpoke/session-tracer)** — A lightweight tool that transforms Claude Code session transcripts into structured JSON traces, making agent activity easier to inspect and analyze.
 
 ## Our Approach
 
+We approach these challenges through seven interconnected dimensions of software engineering:
+
 - **Align** — What are we building, and why?
+- **Structure** — How should the work be planned and organized?
 - **Observe** — What did the agent actually do?
 - **Verify** — Is the work correct, and what evidence supports it?
 - **Understand** — How does the resulting system work?
